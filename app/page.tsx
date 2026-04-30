@@ -118,6 +118,9 @@ const experiences: Experience[] = [
   }
 ];
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const withBasePath = (path: string) => `${basePath}${path}`;
+
 const projects: Project[] = [
   {
     name: "AI-Driven Medical Assistance",
@@ -125,7 +128,7 @@ const projects: Project[] = [
     description:
       "AI-assisted prenatal ultrasound platform work including imaging workflows, frame capture logic, quality analysis, and regulated product delivery.",
     tech: ["Nuxt 4", "Vue 3", "Cornerstone.js", "FastAPI", "PostgreSQL", "AWS Cognito"],
-    image: "/projects/samd-visual.png",
+    image: withBasePath("/projects/samd-visual.png"),
     accent: "medical"
   },
   {
@@ -134,7 +137,7 @@ const projects: Project[] = [
     description:
       "Microservices-based healthcare platform covering EMR, scheduling, reporting, billing, chatbot support, and secure image sharing.",
     tech: ["React", "NestJS", "PostgreSQL", "Redis", "Microservices"],
-    image: "/projects/pms-visual.png",
+    image: withBasePath("/projects/pms-visual.png"),
     accent: "practice"
   },
   {
@@ -143,7 +146,7 @@ const projects: Project[] = [
     description:
       "Hospital operations system for staff timesheets, PTO, rate cards, salary calculations, and reporting exports.",
     tech: ["Vue 3", "Cordova", "Node.js", "MySQL", "Playwright"],
-    image: "/projects/payroll-visual.png",
+    image: withBasePath("/projects/payroll-visual.png"),
     accent: "time"
   },
   {
@@ -152,7 +155,7 @@ const projects: Project[] = [
     description:
       "Manufacturing operations software for sales, service follow-up, lifecycle visibility, payment reminders, and cost-sensitive business tracking.",
     tech: ["Vue 2", "NestJS", "MySQL", "Cordova", "Push Notifications"],
-    image: "/projects/sales-visual.png",
+    image: withBasePath("/projects/sales-visual.png"),
     accent: "sales"
   },
   {
@@ -161,7 +164,7 @@ const projects: Project[] = [
     description:
       "Python automation for validating salary structures and generating monthly payload reports with major manual effort reduction.",
     tech: ["Python", "Pandas", "Excel Automation"],
-    image: "/projects/automation-visual.png",
+    image: withBasePath("/projects/automation-visual.png"),
     accent: "data"
   }
 ];
